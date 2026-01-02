@@ -170,5 +170,3 @@ Project ini dibuat untuk tujuan edukasi dan otomasi personal. Pastikan penggunaa
 **Ficram Manifur Farissa**
 *Electrical Engineering Student*
 Embedded Systems · AI · IoT · Automation
-# fish-it-notifier
-# fish-it-notifier
